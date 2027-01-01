@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/amjad-mm/github-solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/amjad-mm/github-solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/amjad-mm/github-solutions/tree/master/0058-length-of-last-word) |
+| [0168-excel-sheet-column-title](https://github.com/amjad-mm/github-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0387-first-unique-character-in-a-string](https://github.com/amjad-mm/github-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/amjad-mm/github-solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/amjad-mm/github-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/amjad-mm/github-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/amjad-mm/github-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/amjad-mm/github-solutions/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/amjad-mm/github-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/amjad-mm/github-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/amjad-mm/github-solutions/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/amjad-mm/github-solutions/tree/master/0367-valid-perfect-square) |
